@@ -1,0 +1,21 @@
+{
+  "name": "scrappy-skills",
+  "description": "Claude Code skills built on real research. Each skill shows its sources and how solid each one is.",
+  "owner": {
+    "name": "Fjordlight Media"
+  },
+  "plugins": [
+    {
+      "name": "video-hooks",
+      "source": "./plugins/video-hooks",
+      "description": "Brainstorm, write and sharpen short-form video scripts and hooks, starting from the creator's own story.",
+      "category": "content"
+    },
+    {
+      "name": "website-storytelling",
+      "source": "./plugins/website-storytelling",
+      "description": "Stub: website storytelling copy. Method and research still to come.",
+      "category": "content"
+    }
+  ]
+}

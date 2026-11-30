@@ -1,0 +1,9 @@
+{
+  "name": "video-hooks",
+  "version": "0.1.0",
+  "description": "Brainstorm, write and sharpen short-form video scripts and hooks, starting from the creator's own story.",
+  "author": {
+    "name": "Fjordlight Media"
+  },
+  "keywords": ["video", "short-form", "hooks", "scripts", "research"]
+}

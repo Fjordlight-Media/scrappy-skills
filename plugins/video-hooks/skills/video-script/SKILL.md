@@ -8,9 +8,13 @@ description: Use when brainstorming, writing, or sharpening a short-form video s
 A first draft of the process. Refine it as videos are posted and results come in.
 
 ## Where this comes from
-- Research: [SOURCE NAME, LINK, YEAR]
-- How solid it is: [solid study / expert practice / marketing claim]
-- Last checked: [DATE]
+- Research:
+  - George Loewenstein, "The Psychology of Curiosity: A Review and Reinterpretation," *Psychological Bulletin*, https://doi.org/10.1037/0033-2909.116.1.75, 1994
+  - ShortsIntel, "TikTok Hook Benchmarks 2026," https://www.shortsintel.com/statistics/tiktok-hook-benchmarks, 2026
+- How solid it is:
+  - Loewenstein: solid study (a peer-reviewed theory review; applying it to video hooks is our inference)
+  - ShortsIntel: marketing claim (the publisher sells the tool behind the data; sample of videos already doing well)
+- Last checked: 2026-11-30
 - Full notes: references/research.md
 
 ## Order of work

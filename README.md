@@ -32,9 +32,13 @@ claude plugin install video-hooks@scrappy-skills
 ```
 
 ## Where this comes from
-- Research: [SOURCE NAME, LINK, YEAR]
-- How solid it is: [solid study / expert practice / marketing claim]
-- Last checked: [DATE]
+- Research:
+  - George Loewenstein, "The Psychology of Curiosity: A Review and Reinterpretation," *Psychological Bulletin*, https://doi.org/10.1037/0033-2909.116.1.75, 1994
+  - ShortsIntel, "TikTok Hook Benchmarks 2026," https://www.shortsintel.com/statistics/tiktok-hook-benchmarks, 2026
+- How solid it is:
+  - Loewenstein: solid study (a peer-reviewed theory review; applying it to video hooks is our inference)
+  - ShortsIntel: marketing claim (the publisher sells the tool behind the data; sample of videos already doing well)
+- Last checked: 2026-11-30
 - Full notes: [plugins/video-hooks/skills/video-script/references/research.md](plugins/video-hooks/skills/video-script/references/research.md)
 
 ### website-storytelling
@@ -46,9 +50,9 @@ claude plugin install website-storytelling@scrappy-skills
 ```
 
 ## Where this comes from
-- Research: [SOURCE NAME, LINK, YEAR]
-- How solid it is: [solid study / expert practice / marketing claim]
-- Last checked: [DATE]
+- Research: none yet (to be researched)
+- How solid it is: not rated yet
+- Last checked: 2026-11-30
 - Full notes: [plugins/website-storytelling/skills/website-story/references/research.md](plugins/website-storytelling/skills/website-story/references/research.md)
 
 ## License

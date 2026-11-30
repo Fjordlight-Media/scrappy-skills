@@ -9,9 +9,9 @@ disable-model-invocation: true
 **Stub. The method and research are to be researched.** Until then this skill only runs when called by name.
 
 ## Where this comes from
-- Research: [SOURCE NAME, LINK, YEAR]
-- How solid it is: [solid study / expert practice / marketing claim]
-- Last checked: [DATE]
+- Research: none yet (to be researched)
+- How solid it is: not rated yet
+- Last checked: 2026-11-30
 - Full notes: references/research.md
 
 ## Starting requirements

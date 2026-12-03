@@ -1,0 +1,9 @@
+{
+  "name": "web-accessibility",
+  "version": "0.1.0",
+  "description": "An accessibility lead for your website: audits against WCAG 2.2 AA, fixes problems in order of severity, sets up checks that must pass before launch, and reports what still needs a person.",
+  "author": {
+    "name": "Fjordlight Media"
+  },
+  "keywords": ["accessibility", "a11y", "wcag", "axe-core", "playwright", "react", "nextjs", "astro", "ci"]
+}

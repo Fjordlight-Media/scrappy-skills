@@ -12,10 +12,10 @@
       "category": "content"
     },
     {
-      "name": "website-storytelling",
-      "source": "./plugins/website-storytelling",
-      "description": "Stub: website storytelling copy. Method and research still to come.",
-      "category": "content"
+      "name": "web-accessibility",
+      "source": "./plugins/web-accessibility",
+      "description": "An accessibility lead for your website: audits against WCAG 2.2 AA, fixes problems in order of severity, sets up checks that must pass before launch, and reports what still needs a person.",
+      "category": "development"
     }
   ]
 }

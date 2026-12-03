@@ -41,19 +41,34 @@ claude plugin install video-hooks@scrappy-skills
 - Last checked: 2026-11-30
 - Full notes: [plugins/video-hooks/skills/video-script/references/research.md](plugins/video-hooks/skills/video-script/references/research.md)
 
-### website-storytelling
+### web-accessibility
 
-**Stub.** Website storytelling copy. The method and research are still to be researched, so the skill (`website-story`) only runs when called by name.
+An accessibility lead for your website. It audits against WCAG 2.2 AA, fixes problems in order of severity (anything that stops someone first), sets up checks that must pass before launch (lint, axe with Playwright, optional pa11y-ci and Lighthouse CI), and reports what still needs a person. React first, then Next.js, Astro, Vue, Svelte, and sites built with Lovable, Bolt or v0. Skill: `accessibility-check`.
+
+It never calls a site "compliant" or gives legal advice. It changes nothing until you approve its plan, needs no API key, and sends nothing to outside services without asking.
 
 ```
-claude plugin install website-storytelling@scrappy-skills
+claude plugin install web-accessibility@scrappy-skills
 ```
+
+To remove it: `claude plugin uninstall web-accessibility@scrappy-skills`. Any checks it added to your project stay there as ordinary files and can be deleted like any others.
 
 ## Where this comes from
-- Research: none yet (to be researched)
-- How solid it is: not rated yet
-- Last checked: 2026-11-30
-- Full notes: [plugins/website-storytelling/skills/website-story/references/research.md](plugins/website-storytelling/skills/website-story/references/research.md)
+- Research:
+  - W3C, Web Content Accessibility Guidelines 2.2, https://www.w3.org/TR/WCAG22/, 2024
+  - W3C, "Using ARIA" and the ARIA Authoring Practices Guide, https://www.w3.org/WAI/ARIA/apg/
+  - WebAIM, "The WebAIM Million: The 2026 report," https://webaim.org/projects/million/, 2026
+  - Documentation of axe-core, Playwright, eslint-plugin-jsx-a11y, Lighthouse CI, pa11y-ci, Testing Library, Storybook, Next.js, Astro, Svelte, shadcn/ui, Radix, React Aria and Base UI
+- How solid it is:
+  - WCAG and W3C guidance: the standard itself
+  - WebAIM Million: solid study (automated scan of a million home pages; correlations only)
+  - Tool and library docs: expert practice for how they work; their accuracy and accessibility claims are the makers' own
+- Last checked: 2026-12-02
+- Full notes: [plugins/web-accessibility/skills/accessibility-check/references/research.md](plugins/web-accessibility/skills/accessibility-check/references/research.md)
+
+For why accessibility matters and the legal side, with every source dated, see the workbook "Usable by Everyone" at https://gjallarstudio.com/downloads.
+
+Work in progress lives on branches named `wip/<plugin>` until it's ready.
 
 ## License
 

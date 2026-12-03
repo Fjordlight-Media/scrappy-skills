@@ -9,13 +9,7 @@ A Claude Code plugin marketplace of skills built on real research, not just a sy
 
 ## Install
 
-This repo is private for now. Claude Code clones it without prompting for a password, so give git your GitHub login first:
-
-```
-gh auth setup-git
-```
-
-Then add the marketplace and install the plugins you want:
+Add the marketplace, then install the plugins you want:
 
 ```
 claude plugin marketplace add Fjordlight-Media/scrappy-skills

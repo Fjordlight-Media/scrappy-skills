@@ -72,4 +72,4 @@ Work in progress lives on branches named `wip/<plugin>` until it's ready.
 
 ## License
 
-No license yet. Choose one before making this repo public.
+MIT. See [LICENSE](LICENSE). The skills are provided as is, without warranty: they edit code, install packages and add CI checks in your project, so review what they propose before you approve it.

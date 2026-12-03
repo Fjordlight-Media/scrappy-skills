@@ -1,6 +1,6 @@
 # Research notes: website accessibility check
 
-Each entry records the claim, the source, how solid it is, when it was last checked, and how the skill uses it. Sources are paraphrased and linked; none of the authors or publishers has reviewed or endorsed this skill. The legal background (lawsuits, the ADA, Robles v. Domino's, government deadlines) is in Gjallar Studio's workbook and research brief R-2026-12-02 (gjallar.app repo, docs/research/), not here: this skill gives no legal advice.
+Each entry records the claim, the source, how solid it is, when it was last checked, and how the skill uses it. Sources are paraphrased and linked; none of the authors or publishers has reviewed or endorsed this skill. The legal background (lawsuits, the ADA, Robles v. Domino's, government deadlines) is in Gjallar Studio's workbook "Usable by Everyone" (https://gjallarstudio.com/downloads), with every source dated, not here: this skill gives no legal advice.
 
 Strength labels:
 - **Standard**: the published standard or official guidance the work is measured against.

@@ -105,6 +105,10 @@ Work in progress lives on branches named `wip/<plugin>` until it's ready.
 
 Eval suites live in `evals/<plugin>/`, outside the plugin folders, so the plugins themselves hold only Markdown, JSON and images. How to run one: [scripts/run-evals.md](scripts/run-evals.md). Runs cost real model usage.
 
+## Privacy
+
+The skills run on your own machine and send nothing to Fjordlight Media. What each one reads, writes and can send elsewhere (only if you agree): [Privacy policy](PRIVACY.md).
+
 ## License
 
 MIT. See [LICENSE](LICENSE). The skills are provided as is, without warranty: they edit code, install packages and add CI checks in your project, so review what they propose before you approve it.

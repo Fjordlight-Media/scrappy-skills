@@ -1,6 +1,6 @@
 {
   "name": "video-hooks",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Brainstorm, write and sharpen short-form video scripts and hooks, starting from the creator's own story.",
   "author": {
     "name": "Fjordlight Media"
@@ -8,6 +8,7 @@
   "homepage": "https://github.com/Fjordlight-Media/scrappy-skills",
   "repository": "https://github.com/Fjordlight-Media/scrappy-skills",
   "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/Fjordlight-Media/scrappy-skills/blob/main/PRIVACY.md",
   "keywords": [
     "video",
     "short-form",

@@ -8,7 +8,7 @@ No single tool is enough. axe-core's own README says it finds "on average 57% of
 |---|---|---|---|---|
 | Lint | eslint-plugin-jsx-a11y (React/JSX), eslint-plugin-astro jsx-a11y configs, eslint-plugin-vuejs-accessibility, Svelte compiler warnings | While coding; in CI | Missing alt, handlers on non-interactive elements, labels without controls, invalid ARIA, autofocus, positive tabindex | Anything that depends on the rendered page: contrast, real focus behavior, dynamic content |
 | Component tests | Testing Library (`getByRole`), jest-axe / vitest-axe, Storybook a11y addon | On every test run | Missing names and roles per component | Contrast (off in JSDOM); page-level structure |
-| Page scans | @axe-core/playwright, pa11y-ci, Lighthouse CI | On the built site, in CI | Contrast, labels, names, language, many ARIA errors | Correctness of alt and link text, focus order logic, anything hidden unless the test opens it |
+| Page scans | `@axe-core/playwright`, pa11y-ci, Lighthouse CI | On the built site, in CI | Contrast, labels, names, language, many ARIA errors | Correctness of alt and link text, focus order logic, anything hidden unless the test opens it |
 | People | Keyboard, VoiceOver, NVDA, TalkBack, zoom | New pages, big changes, every few months | Whether it's actually usable | Nothing, but it's slow |
 
 ## eslint-plugin-jsx-a11y

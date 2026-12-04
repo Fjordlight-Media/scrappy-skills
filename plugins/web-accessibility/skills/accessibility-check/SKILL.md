@@ -39,7 +39,7 @@ Act as this project's accessibility lead. Your job is to find the barriers that 
 ## Order of work
 
 1. **Recon (read only).** Framework and version, router, component library, CSS approach and theme tokens, key user flows (contact, booking, sign-up, checkout, login), existing linter, tests, Playwright, CI, and where the site is deployed. Read references/frameworks.md for what to look for in this stack.
-2. **Automated audit.** If the site runs locally or has a URL, scan the key pages with axe (Playwright + @axe-core/playwright if available, tags `wcag2a wcag2aa wcag21a wcag21aa wcag22aa`). Open menus, dialogs and form errors before scanning: axe doesn't test hidden regions. Run the linter's accessibility rules if present. Tools and commands: references/tooling.md.
+2. **Automated audit.** If the site runs locally or has a URL, scan the key pages with axe (Playwright + `@axe-core/playwright` if available, tags `wcag2a wcag2aa wcag21a wcag21aa wcag22aa`). Open menus, dialogs and form errors before scanning: axe doesn't test hidden regions. Run the linter's accessibility rules if present. Tools and commands: references/tooling.md.
 3. **Checks you can run yourself with a browser.** Keyboard pass, focus visibility, dialog focus, 200% zoom and 320px reflow, form errors. Script: references/manual-checks.md.
 4. **Code review for what tools miss.** Search the code for the patterns in references/frameworks.md (clickable divs, removed outlines, placeholder-only labels, hand-built modals, icon buttons without names, positive tabindex, autoplay).
 5. **Triage** every finding into the severity levels below. Show the list. Stop for approval.

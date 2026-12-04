@@ -97,6 +97,8 @@ To remove it: `claude plugin uninstall website-storytelling@scrappy-skills`. Any
 
 Work in progress lives on branches named `wip/<plugin>` until it's ready.
 
+Eval suites live in `evals/<plugin>/`, outside the plugin folders, so the plugins themselves hold only Markdown, JSON and images. Run one with `scripts/eval.sh <plugin> [options]`; runs cost real model usage.
+
 ## License
 
 MIT. See [LICENSE](LICENSE). The skills are provided as is, without warranty: they edit code, install packages and add CI checks in your project, so review what they propose before you approve it.

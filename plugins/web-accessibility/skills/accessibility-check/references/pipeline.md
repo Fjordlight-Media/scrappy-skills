@@ -11,7 +11,7 @@ Goal: every push runs the accessibility checks, and a failure blocks the deploy.
 ## 2. Add the layers
 
 1. **Lint:** the framework's accessibility linter (tooling.md). Make the `lint` script include it.
-2. **Page scans:** Playwright + @axe-core/playwright for the key pages and flows. One test per page, plus tests that open each menu/dialog/error state and scan again. Use Playwright's `webServer` setting to start the production build before tests.
+2. **Page scans:** Playwright + `@axe-core/playwright` for the key pages and flows. One test per page, plus tests that open each menu/dialog/error state and scan again. Use Playwright's `webServer` setting to start the production build before tests.
 3. **Optional second signals:** pa11y-ci over the sitemap; Lighthouse CI with `categories:accessibility` asserted. Don't let these replace the axe tests.
 
 Example of scanning a state that's hidden by default:

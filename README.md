@@ -43,6 +43,12 @@ An accessibility lead for your website. It audits against WCAG 2.2 AA, fixes pro
 
 It never calls a site "compliant" or gives legal advice. It changes nothing until you approve its plan, needs no API key, and sends nothing to outside services without asking.
 
+Data it can send off your machine, and only if you say yes:
+- **Lighthouse CI reports** (optional). Lighthouse CI's quick start uploads reports to Google's temporary public storage, where anyone with the link can open them. The skill asks before using it and otherwise keeps reports in your project (`filesystem` target).
+- **Package downloads.** Installing test tools (axe-core, Playwright, pa11y-ci, Lighthouse CI) fetches them from your package manager's registry. It asks before installing anything.
+
+It collects no personal data and sends nothing to Fjordlight Media.
+
 ```
 claude plugin install web-accessibility@scrappy-skills
 ```

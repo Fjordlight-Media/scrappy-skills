@@ -15,7 +15,7 @@ Add the marketplace, then install the plugins you want:
 claude plugin marketplace add Fjordlight-Media/scrappy-skills
 ```
 
-The skills run on your own machine. They send nothing to Fjordlight Media, and they ask before sending anything to any outside service.
+The skills run on your own machine. They send nothing to Fjordlight Media, and they ask before sending anything to any outside service. Details: [PRIVACY.md](PRIVACY.md).
 
 ## Plugins
 

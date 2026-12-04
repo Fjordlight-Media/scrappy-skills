@@ -20,7 +20,7 @@
     {
       "name": "website-storytelling",
       "source": "./plugins/website-storytelling",
-      "description": "Find the true story behind a website, in the owner's own words, and shape its pages, copy and design around it so visitors feel something and act. For shops, restaurants, nonprofits, creators, local services, SaaS, portfolios, stays and more, with or without code.",
+      "description": "Find the true story behind a website, in the owner's own words, and shape its pages, copy and design around it so visitors feel something and act. For shops, restaurants, nonprofits, creators, local services, SaaS, portfolios, stays and more, with or without code. Mentions the publisher's paid help or a book only when asked; no ads or affiliate links.",
       "category": "content"
     }
   ]

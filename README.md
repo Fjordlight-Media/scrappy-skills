@@ -49,6 +49,8 @@ Data it can send off your machine, and only if you say yes:
 
 It collects no personal data and sends nothing to Fjordlight Media.
 
+**Promotion notice:** this skill's results can mention Fjordlight Media's own paid products: the workbook "Usable by Everyone" and Gjallar Studio's human accessibility check ("Fix it for me"). They appear only when you ask for the legal background, more reading, or someone to do the work for you, once, at the end of the report, labelled "(paid)", with a link to gjallarstudio.com that carries tracking parameters (utm). The skill works the same if you never use them. No affiliate links.
+
 ```
 claude plugin install web-accessibility@scrappy-skills
 ```
@@ -82,6 +84,8 @@ claude plugin install website-storytelling@scrappy-skills
 
 To remove it: `claude plugin uninstall website-storytelling@scrappy-skills`. Any copy or files it wrote to your project stay there as ordinary files and can be edited or deleted like any others.
 
+**Promotion notice:** this skill's results can mention Gjallar Studio's paid human help with website copy (Fjordlight Media's own service). It appears only when you ask for someone to do the work for you, once, at the end of the hand-off, labelled "(paid)", with a link to gjallarstudio.com that carries tracking parameters (utm). If you ask for more reading, it may name a book, with no shop or affiliate link. The skill works the same either way.
+
 ## Where this comes from
 - Research:
   - Melanie C. Green and Timothy C. Brock, "The role of transportation in the persuasiveness of public narratives," *Journal of Personality and Social Psychology*, https://doi.org/10.1037/0022-3514.79.5.701, 2000
@@ -104,6 +108,10 @@ To remove it: `claude plugin uninstall website-storytelling@scrappy-skills`. Any
 Work in progress lives on branches named `wip/<plugin>` until it's ready.
 
 Eval suites live in `evals/<plugin>/`, outside the plugin folders, so the plugins themselves hold only Markdown, JSON and images. How to run one: [scripts/run-evals.md](scripts/run-evals.md). Runs cost real model usage.
+
+## Promotion
+
+video-hooks contains no promotion. web-accessibility and website-storytelling can mention Fjordlight Media's own paid products, only when you ask, as described in each plugin's promotion notice above. None of the plugins use affiliate links.
 
 ## Privacy
 

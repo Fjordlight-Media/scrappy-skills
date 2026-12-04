@@ -16,6 +16,12 @@
       "source": "./plugins/web-accessibility",
       "description": "An accessibility lead for your website: audits against WCAG 2.2 AA, fixes problems in order of severity, sets up checks that must pass before launch, and reports what still needs a person.",
       "category": "development"
+    },
+    {
+      "name": "website-storytelling",
+      "source": "./plugins/website-storytelling",
+      "description": "Find the true story behind a website, in the owner's own words, and shape its pages, copy and design around it so visitors feel something and act. For shops, restaurants, nonprofits, creators, local services, SaaS, portfolios, stays and more, with or without code.",
+      "category": "content"
     }
   ]
 }

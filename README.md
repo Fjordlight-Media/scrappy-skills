@@ -62,6 +62,37 @@ To remove it: `claude plugin uninstall web-accessibility@scrappy-skills`. Any ch
 
 For why accessibility matters and the legal side, with every source dated, see the workbook "Usable by Everyone" at https://gjallarstudio.com/downloads.
 
+### website-storytelling
+
+A story editor for your website. It first learns what kind of site it is (shop, restaurant, nonprofit, creator, local service, SaaS, portfolio, stay or anything else), what you want visitors to do and feel, and your own story, asking a few plain questions at a time. Then it plans your pages in phone order, writes copy in your words that doesn't read like AI, weaves in facts with their sources, and suggests design changes you can actually make. Works on a site's code (React, Next.js, Astro, Lovable, Shopify themes and others), a live site you edit in a builder, or a plan with no site yet. Skill: `website-story`.
+
+It never invents quotes, reviews, numbers or history; missing details stay as visible questions for you to answer. It changes nothing until you approve its plan and drafts, needs no API key, and sends nothing to outside services without asking. For a full accessibility check it hands off to `web-accessibility`.
+
+```
+claude plugin install website-storytelling@scrappy-skills
+```
+
+To remove it: `claude plugin uninstall website-storytelling@scrappy-skills`. Any copy or files it wrote to your project stay there as ordinary files and can be edited or deleted like any others.
+
+## Where this comes from
+- Research:
+  - Melanie C. Green and Timothy C. Brock, "The role of transportation in the persuasiveness of public narratives," *Journal of Personality and Social Psychology*, https://doi.org/10.1037/0022-3514.79.5.701, 2000
+  - Tom van Laer and others, "The Extended Transportation-Imagery Model," *Journal of Consumer Research*, https://openaccess.city.ac.uk/id/eprint/6755/, 2014
+  - Cynthia Cryder, George Loewenstein and Richard Scheines, "The donor is in the details," *Organizational Behavior and Human Decision Processes*, https://www.cmu.edu/dietrich/sds/docs/loewenstein/DonorInDetails.pdf, 2013
+  - Arunesh Mathur and others, "Dark Patterns at Scale," https://arxiv.org/abs/1907.07032, 2019
+  - Nielsen Norman Group usability research on reading, About pages, home pages and nonprofit sites, e.g. https://www.nngroup.com/articles/about-us-information-on-websites/, 2011–2024
+  - Baymard Institute research on product pages and accommodation sites, e.g. https://baymard.com/research-articles/new-research-travel-accommodations, 2018–2022
+  - FTC, Rule on the Use of Consumer Reviews and Testimonials (16 CFR Part 465), https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials, 2024
+  - Wikipedia, "Signs of AI writing" (WikiProject AI Cleanup), https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+- How solid it is:
+  - Story research: solid studies (lab and health topics; effects are modest, and some famous findings, like "one face beats statistics", failed to replicate). Applying them to websites is our inference.
+  - NN/g and Baymard: expert practice (usability research, some of it old); restaurant guidance rests on vendor surveys (marketing claims)
+  - FTC rule: the regulation itself (US only; not legal advice)
+  - Signs of AI writing: expert practice; its newest word lists are unchecked
+  - Design advice (type, color, motion): little evidence; offered as judgment
+- Last checked: 2026-12-03
+- Full notes: [plugins/website-storytelling/skills/website-story/references/research.md](plugins/website-storytelling/skills/website-story/references/research.md)
+
 Work in progress lives on branches named `wip/<plugin>` until it's ready.
 
 ## License

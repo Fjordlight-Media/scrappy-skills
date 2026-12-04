@@ -4,10 +4,10 @@ Eval suites live in `evals/<plugin>/`, outside the plugin folders. Test fixtures
 
 The runner copies the plugin and its suite into a temporary folder, turns each `fixture.md` back into `fixture.sh`, runs `claude plugin eval` there, and copies results back to `evals/<plugin>/results/` (gitignored). Runs cost real model usage.
 
-From the repository root:
+Setup, once: save the code block at the end of this page as an executable command outside this repository, for example `~/.local/bin/scrappy-evals` (and make it executable). Then, from the repository root:
 
 ```
-bash <(sed -n '/^````bash$/,/^````$/{//!p}' scripts/run-evals.md) website-storytelling --runs 1 --case 'd-*'
+scrappy-evals website-storytelling --runs 1 --case 'd-*'
 ```
 
 Add `--scaffold --allow-tools Write Edit` for the cases that build a test site (f, g, m). The first run asks you to trust the plugin folder; `--trust-plugin` answers for you.

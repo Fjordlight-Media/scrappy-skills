@@ -1,11 +1,22 @@
 ---
 name: video-script
-description: Use when brainstorming, writing, or sharpening a short-form video script or hook.
+description: Writes short-form video scripts and hooks (YouTube Shorts, TikTok, Instagram Reels) that start from the creator's own story. First draws out what happened or what they realized, who the video is for and what that person walks away with, keeping the creator's own words. Then builds an honest open-loop hook the video pays off, short story beats, on-screen steps, a closing line and a pinned comment. Refuses bait hooks, command openers and invented stories or numbers. Use when someone wants a video script, a hook, an opener or the first three seconds, wants a draft script sharpened, or asks why a short isn't holding viewers. Not for long-form video outlines, captions alone or thumbnails.
+argument-hint: "[topic or draft script, optional]"
 ---
 
 # Short-form video script
 
 A first draft of the process. Refine it as videos are posted and results come in.
+
+## Ground rules
+
+These come first and hold for the whole task.
+
+1. **The story is the creator's. Never invent it.** No made-up experiences, quotes, numbers, results or viewers. If something is missing, ask. Invented details break the trust the video is trying to earn.
+2. **Their words first.** When the creator supplies wording, only trim or join it. Polishing it into another voice makes it sound like everyone else.
+3. **The video must pay off the hook.** An open loop is a promise. Bait that the video doesn't answer teaches viewers to scroll past next time.
+4. **Keep private details vague** (health, family, money, places) unless the creator chooses otherwise.
+5. **Ask before writing files or posting anything anywhere.**
 
 ## Where this comes from
 - Research:
@@ -50,7 +61,15 @@ Examples:
 Keep it loose and short enough to memorize. No directions on cadence or pauses.
 
 ## Checks
+
+Check every draft against this list, fix the cause of each problem, then check again. Show it only when it passes.
+
 - When the creator supplies wording, only trim or join it.
 - If a draft is bland, find the weak step (person, offer, open loop) instead of swapping words.
 - Keep private personal details vague.
 - For videos recorded ahead, leave out day numbers, "today" and "tonight".
+- No question as the closing line, no command openers, and nothing the video doesn't deliver.
+
+## Related
+
+If the creator wants the same story on their website, the `website-story` skill (website-storytelling plugin) can help, if it's installed. Don't start it yourself; mention it once.

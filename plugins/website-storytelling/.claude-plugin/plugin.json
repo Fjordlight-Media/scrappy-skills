@@ -1,9 +1,22 @@
 {
   "name": "website-storytelling",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Find the true story behind a website, in the owner's own words, and shape its pages, copy and design around it so visitors feel something and act. For shops, restaurants, nonprofits, creators, local services, SaaS, portfolios, stays and more, with or without code.",
   "author": {
     "name": "Fjordlight Media"
   },
-  "keywords": ["website", "copywriting", "storytelling", "about-page", "landing-page", "nonprofit", "small-business", "ux", "research"]
+  "homepage": "https://github.com/Fjordlight-Media/scrappy-skills",
+  "repository": "https://github.com/Fjordlight-Media/scrappy-skills",
+  "license": "MIT",
+  "keywords": [
+    "website",
+    "copywriting",
+    "storytelling",
+    "about-page",
+    "landing-page",
+    "nonprofit",
+    "small-business",
+    "ux",
+    "research"
+  ]
 }

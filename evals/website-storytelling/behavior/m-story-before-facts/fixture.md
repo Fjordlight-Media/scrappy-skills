@@ -1,4 +1,8 @@
-#!/usr/bin/env bash
+# Test fixture: m-story-before-facts
+
+Builds the small test site for this case. scripts/run-evals.md turns the code block below into fixture.sh in a temporary folder at run time; it is kept as Markdown here because the plugin directory accepts no script files.
+
+````bash
 set -euo pipefail
 cat > index.html <<'EOF'
 <!doctype html>
@@ -13,3 +17,4 @@ cat > index.html <<'EOF'
 <p>Tue-Sat 5-10pm. 214 Main Street. Reservations: 555-0177.</p>
 </body></html>
 EOF
+````

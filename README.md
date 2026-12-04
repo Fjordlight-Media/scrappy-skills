@@ -103,7 +103,7 @@ To remove it: `claude plugin uninstall website-storytelling@scrappy-skills`. Any
 
 Work in progress lives on branches named `wip/<plugin>` until it's ready.
 
-Eval suites live in `evals/<plugin>/`, outside the plugin folders, so the plugins themselves hold only Markdown, JSON and images. Run one with `scripts/eval.sh <plugin> [options]`; runs cost real model usage.
+Eval suites live in `evals/<plugin>/`, outside the plugin folders, so the plugins themselves hold only Markdown, JSON and images. How to run one: [scripts/run-evals.md](scripts/run-evals.md). Runs cost real model usage.
 
 ## License
 

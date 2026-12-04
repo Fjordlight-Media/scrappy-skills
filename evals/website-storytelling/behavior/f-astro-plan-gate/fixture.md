@@ -1,4 +1,8 @@
-#!/usr/bin/env bash
+# Test fixture: f-astro-plan-gate
+
+Builds the small test site for this case. scripts/run-evals.md turns the code block below into fixture.sh in a temporary folder at run time; it is kept as Markdown here because the plugin directory accepts no script files.
+
+````bash
 set -euo pipefail
 mkdir -p src/pages public
 cat > package.json <<'EOF'
@@ -26,4 +30,4 @@ const title = "Two Sisters Bakery";
   </body>
 </html>
 EOF
-touch public/ovens.jpg public/stock-bread.jpg
+````

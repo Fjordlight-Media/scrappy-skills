@@ -4,7 +4,7 @@ Claude Code plugin with one skill, `video-script`: it writes short-form video sc
 
 It asks what happened first, keeps the creator's own words, and refuses bait hooks and invented stories or numbers. It writes no files and posts nothing without asking.
 
-Published by Fjordlight Media LLC (Gjallar Studio). License: MIT. [Privacy policy](https://github.com/Fjordlight-Media/scrappy-skills/blob/main/PRIVACY.md).
+Published by Fjordlight Media LLC (Gjallar Studio). License: MIT. The privacy policy is linked from the plugin's listing.
 
 ## Try it
 
@@ -24,8 +24,8 @@ None. No ads, paid links or affiliate links.
 
 Entry numbers match the skill's research notes, which say how solid each source is and where it falls short.
 
-1. [The Psychology of Curiosity](https://doi.org/10.1037/0033-2909.116.1.75), Loewenstein, 1994 ([readable copy](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)), found through [Influencer Marketing Hub](https://influencermarketinghub.com/?p=237448)
-2. [TikTok Hook Benchmarks 2026](https://www.shortsintel.com/statistics/tiktok-hook-benchmarks), ShortsIntel
+1. The Psychology of Curiosity, Loewenstein, Psychological Bulletin, 1994, found through Influencer Marketing Hub
+2. TikTok Hook Benchmarks 2026, ShortsIntel
 3. What Makes Online Content Viral?, Berger and Milkman, Journal of Marketing Research, 2012
 4. Narrative Analysis: Oral Versions of Personal Experience, Labov and Waletzky, 1967
 5. Fighting Engagement Bait on Facebook, Meta, December 18, 2017

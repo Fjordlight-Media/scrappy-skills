@@ -42,7 +42,7 @@ Do not write a hook before steps 1 to 3 are clear. Copy this list into your repl
 - [ ] 1. **The creator's story first.** Ask them to ramble what happened or what they realized. Keep their wording.
 - [ ] 2. **Who is it for?** One clear person, the moment they are in, and what they should feel.
 - [ ] 3. **What do they walk away with?** Something useful, ideally steps worth saving, and one thing to do next.
-- [ ] 4. **Hook.** Read references/hook-check.md first. Sources and limits are in references/research.md.
+- [ ] 4. **Hook.** Read "Hook check" in references/research.md first; the sources and their limits follow it.
 - [ ] 5. **Story** as short proof that the offer works.
 - [ ] 6. **Steps** shown on screen.
 - [ ] 7. **Closing line.** No question at the end. Any question goes in a pinned or first comment.
@@ -76,7 +76,7 @@ Check every draft against this list, fix the cause of each problem, then check a
 
 - **The stranger test.** Someone who has never seen the creator knows within about five seconds who this is, what's going on and why it matters to them. If the story jumps in time, say so out loud or on screen.
 - When the creator supplies wording, only trim or join it.
-- Every opener passes references/hook-check.md.
+- Every opener passes the hook check.
 - If a draft is bland, find the weak step (person, offer, open loop) instead of swapping words.
 - Keep private personal details vague.
 - For videos recorded ahead, leave out day numbers, "today" and "tonight".

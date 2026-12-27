@@ -26,6 +26,6 @@ Entry numbers match the skill's research notes, which say how solid each source 
 
 1. [The Psychology of Curiosity](https://doi.org/10.1037/0033-2909.116.1.75), Loewenstein, 1994 ([readable copy](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)), found through [Influencer Marketing Hub](https://influencermarketinghub.com/?p=237448)
 2. [TikTok Hook Benchmarks 2026](https://www.shortsintel.com/statistics/tiktok-hook-benchmarks), ShortsIntel
-3. [What Makes Online Content Viral?](https://doi.org/10.1509/jmr.10.0353), Berger and Milkman, 2012
-4. Narrative Analysis: Oral Versions of Personal Experience, Labov and Waletzky, 1967 ([Labov on the model](https://www.ling.upenn.edu/~labov/sfs.html))
-5. [Fighting Engagement Bait on Facebook](https://about.fb.com/news/2017/12/news-feed-fyi-fighting-engagement-bait-on-facebook/), Meta, 2017
+3. What Makes Online Content Viral?, Berger and Milkman, Journal of Marketing Research, 2012
+4. Narrative Analysis: Oral Versions of Personal Experience, Labov and Waletzky, 1967
+5. Fighting Engagement Bait on Facebook, Meta, December 18, 2017

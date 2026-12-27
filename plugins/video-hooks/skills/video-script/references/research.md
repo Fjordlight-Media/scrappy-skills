@@ -1,6 +1,6 @@
 # Research notes: short-form video hooks
 
-Each entry records the claim, the source, how solid it is, when it was last checked, and how the skill uses it. Sources are paraphrased and named by author, title and date; the plugin's front page lists web addresses under the same entry numbers. None of the authors or publishers has reviewed or endorsed this skill.
+Each entry records the claim, the source, how solid it is, when it was last checked, and how the skill uses it. Sources are paraphrased and named by author, title and date. None of the authors or publishers has reviewed or endorsed this skill.
 
 Strength labels:
 - **Solid study**: peer-reviewed research or a review of it.

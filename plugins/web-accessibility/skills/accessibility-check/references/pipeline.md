@@ -6,12 +6,12 @@ Goal: every push runs the accessibility checks, and a failure blocks the deploy.
 
 - Where does the code live? (GitHub, or only inside an AI builder.) No repo → no CI gate; offer the manual routine in manual-checks.md instead, and suggest syncing to GitHub if the builder supports it.
 - How is it deployed? (Vercel, Netlify, Cloudflare, the builder's own hosting.) Find out whether deploys happen on push to the main branch.
-- Existing scripts: `lint`, `test`, `build`, `preview`/`start`. Existing Playwright config.
+- Which lint, test, build and preview scripts the project already has, and any Playwright setup.
 
 ## 2. Add the layers
 
 1. **Lint:** the framework's accessibility linter (tooling.md). Make the `lint` script include it.
-2. **Page scans:** Playwright + `@axe-core/playwright` for the key pages and flows. One test per page, plus tests that open each menu/dialog/error state and scan again. Use Playwright's `webServer` setting to start the production build before tests.
+2. **Page scans:** Playwright + axe-core's Playwright integration for the key pages and flows. One test per page, plus tests that open each menu/dialog/error state and scan again. Use Playwright's `webServer` setting to start the production build before tests.
 3. **Optional second signals:** pa11y-ci over the sitemap; Lighthouse CI with `categories:accessibility` asserted. Don't let these replace the axe tests.
 
 Example of scanning a state that's hidden by default:
@@ -51,27 +51,16 @@ test('booking dialog keeps and returns focus', async ({ page }) => {
 
 ## 3. The workflow
 
-GitHub Actions, runs on every push and pull request (action versions from Lighthouse CI's docs, 2026-12-02; check for newer ones):
+One CI job named "Accessibility" that runs on every push and every pull request. If the project already has a CI workflow, copy how it prepares the project and add a job beside it. If it has none, write one from the CI provider's current documentation.
 
-```yaml
-name: Accessibility
-on: [push, pull_request]
-jobs:
-  a11y:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
-        with:
-          node-version: 22
-      - run: npm ci
-      - run: npx eslint .
-      - run: npm run build
-      - run: npx playwright install --with-deps chromium
-      - run: npx playwright test
-```
+The job, in this order (each step stops the job if it fails):
 
-Adapt to the project's package manager and scripts. If Lighthouse CI is added, use the `filesystem` upload target unless the user agrees to public temporary storage.
+1. Check out the code and set up the project's Node.js version, with dependencies exactly as locked.
+2. Run the linter, accessibility rules included.
+3. Make the production build.
+4. Run the Playwright tests against that build. The CI machine needs the browser Playwright uses; its CI documentation covers that.
+
+Use the project's own scripts and tools. Show the user the finished workflow file before adding it. If Lighthouse CI is added, use the `filesystem` upload target unless the user agrees to public temporary storage.
 
 ## 4. Make it required
 

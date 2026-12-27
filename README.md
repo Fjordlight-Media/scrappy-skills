@@ -5,7 +5,7 @@ A Claude Code plugin marketplace of skills built on real research, not just a sy
 - Every skill shows its sources and how solid each one is, in that skill's `references/research.md`.
 - Each topic is its own plugin, so you install only what you want.
 - No invented sources, quotes or statistics. Anything not yet checked is marked unchecked.
-- Experts are paraphrased and linked. None of them has reviewed or endorsed these skills.
+- Experts are paraphrased, with links to the sources. None of them has reviewed or endorsed these skills.
 
 ## Install
 
@@ -49,8 +49,6 @@ Data it can send off your machine, and only if you say yes:
 
 It collects no personal data and sends nothing to Fjordlight Media.
 
-**Promotion notice:** this skill's results can mention Fjordlight Media's own paid products: the workbook "Usable by Everyone" and Gjallar Studio's human accessibility check ("Fix it for me"). They appear only when you ask for the legal background, more reading, or someone to do the work for you, once, at the end of the report, labelled "(paid)", with a link to gjallarstudio.com that carries tracking parameters (utm). The skill works the same if you never use them. No affiliate links.
-
 ```
 claude plugin install web-accessibility@scrappy-skills
 ```
@@ -70,8 +68,6 @@ To remove it: `claude plugin uninstall web-accessibility@scrappy-skills`. Any ch
 - Last checked: 2026-12-02
 - Full notes: [plugins/web-accessibility/skills/accessibility-check/references/research.md](plugins/web-accessibility/skills/accessibility-check/references/research.md)
 
-For why accessibility matters and the legal side, with every source dated, see the workbook "Usable by Everyone" at https://gjallarstudio.com/downloads.
-
 ### website-storytelling
 
 A story editor for your website. It first learns what kind of site it is (shop, restaurant, nonprofit, creator, local service, SaaS, portfolio, stay or anything else), what you want visitors to do and feel, and your own story, asking a few plain questions at a time. Then it plans your pages in phone order, writes copy in your words that doesn't read like AI, weaves in facts with their sources, and suggests design changes you can actually make. Works on a site's code (React, Next.js, Astro, Lovable, Shopify themes and others), a live site you edit in a builder, or a plan with no site yet. Skill: `website-story`.
@@ -84,7 +80,7 @@ claude plugin install website-storytelling@scrappy-skills
 
 To remove it: `claude plugin uninstall website-storytelling@scrappy-skills`. Any copy or files it wrote to your project stay there as ordinary files and can be edited or deleted like any others.
 
-**Promotion notice:** this skill's results can mention Gjallar Studio's paid human help with website copy (Fjordlight Media's own service). It appears only when you ask for someone to do the work for you, once, at the end of the hand-off, labelled "(paid)", with a link to gjallarstudio.com that carries tracking parameters (utm). If you ask for more reading, it may name a book, with no shop or affiliate link. The skill works the same either way.
+**Promotion notice:** this skill's results can mention Gjallar Studio's paid human help with website copy (Fjordlight Media's own service). It appears only when you ask for someone to do the work for you, once, at the end of the hand-off, labeled "(paid)", with a link to gjallarstudio.com that carries tracking parameters (utm). If you ask for more reading, it may name a book, with no shop or affiliate link. The skill works the same either way.
 
 ## Where this comes from
 - Research:
@@ -111,7 +107,7 @@ Eval suites live in `evals/<plugin>/`, outside the plugin folders, so the plugin
 
 ## Promotion
 
-video-hooks contains no promotion. web-accessibility and website-storytelling can mention Fjordlight Media's own paid products, only when you ask, as described in each plugin's promotion notice above. None of the plugins use affiliate links.
+video-hooks and web-accessibility contain no promotion. website-storytelling can mention Fjordlight Media's own paid help, only when you ask, as described in its promotion notice above. None of the plugins use affiliate links.
 
 ## Privacy
 

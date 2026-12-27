@@ -24,7 +24,7 @@ Search the code for these first. They're behind most of what WebAIM's 2026 scan 
 
 ## React (any React app)
 
-- **Component libraries.** shadcn/ui copies components into the project (look for `components/ui/`). It's built on Radix UI, Base UI or React Aria; check `package.json` (`@radix-ui/*` packages, a Base UI package, or `react-aria-components`). These handle roles, keyboard and focus for their components. You still supply:
+- **Component libraries.** shadcn/ui copies components into the project (look for `components/ui/`). It's built on Radix UI, Base UI or React Aria; check the project's dependencies (Radix, Base UI or React Aria). These handle roles, keyboard and focus for their components. You still supply:
   - a title for every dialog (Radix: `Dialog.Title`, wrap in `VisuallyHidden` if it shouldn't show; Radix says to pass `aria-describedby={undefined}` to `Dialog.Content` if there's no description);
   - names for icon-only triggers and buttons;
   - contrast: check the theme tokens (in shadcn projects, CSS variables such as `--muted-foreground`, `--primary`, `--ring` in the global CSS) against their backgrounds, in light and dark mode;
@@ -33,34 +33,34 @@ Search the code for these first. They're behind most of what WebAIM's 2026 scan 
 - **Focus management.** React re-renders can drop focus (React's legacy accessibility docs warn about focus "being lost or set to an unexpected element"). Check: after closing a dialog, focus returns to its trigger; after deleting a list item, focus goes somewhere sensible; after submitting a form with errors, focus moves to the first error or an error summary.
 - **Client-side routing.** Page changes without a reload aren't announced unless the framework does it (Next.js does; see below). For React Router, TanStack Router and other SPAs, verify with a screen reader. If silent, on navigation set `document.title` and move focus to the new page's `h1` (give it `tabIndex={-1}`); Gatsby's 2019 user testing found focusing a heading "the best experience". A polite live region announcing the title is a second option.
 - **Tailwind.** `sr-only` for visually hidden text; `focus-visible:` variants for focus rings; `motion-reduce:` to turn off animation for people who ask for reduced motion.
-- **Forms.** With react-hook-form or similar, wire each error message to its field: `aria-invalid={!!error}` and `aria-describedby` pointing at the message's `id`.
+- **Forms.** Whatever form library is used, wire each error message to its field: `aria-invalid={!!error}` and `aria-describedby` pointing at the message's `id`.
 - **Lint:** `eslint-plugin-jsx-a11y` (`flatConfigs.recommended` or `.strict`). Tests: Testing Library `getByRole` queries; `jest-axe` or `vitest-axe` (contrast checks are off in JSDOM).
 
 ## Next.js (v0 projects start here)
 
 - v0 starts new chats with a Next.js app using shadcn/ui and Tailwind CSS (v0 docs).
-- `next lint` was removed in Next.js 16; run ESLint directly (`npx eslint .`). `eslint-config-next` is the base config; Next's docs disagree on which jsx-a11y rules it includes, so add `eslint-plugin-jsx-a11y`'s recommended set explicitly and check for duplicate-plugin conflicts.
+- Next.js 16 removed its built-in lint command; run ESLint directly. `eslint-config-next` is the base config; Next's docs disagree on which jsx-a11y rules it includes, so add `eslint-plugin-jsx-a11y`'s recommended set explicitly and check for duplicate-plugin conflicts.
 - Next.js has a built-in route announcer for client-side navigation. It reads `document.title`, then the `h1`, then the URL path. So every page needs a unique, descriptive title (App Router: `metadata` or `generateMetadata`).
 - `next/image` requires an `alt` prop; check that it says something meaningful, or is `""` for decorative images.
 - Root layout: `<html lang>`.
-- Page scans: run against `next build && next start` (production), not the dev server.
+- Page scans: run against the production build, not the dev server.
 
 ## Lovable
 
 - New Lovable apps since May 13, 2026 (June 22, 2026 for Enterprise) use TanStack Start; older apps use React + Vite (Lovable FAQ). Both are React: everything in the React section applies.
-- Lovable's docs don't state a default component library. Check `package.json` and `components/ui/` rather than assuming shadcn/ui.
+- Lovable's docs don't state a default component library. Check the dependencies and `components/ui/` rather than assuming shadcn/ui.
 - Client-side routing: verify page-change announcements by hand (see React).
-- Code changes made outside Lovable sync through GitHub; the CI gate runs on that GitHub repo. Put the project rules (below) in Lovable's project instructions as well, so Lovable's own edits follow them.
+- Code changes made outside Lovable sync through GitHub; the CI gate runs on that GitHub repo. Put the project rules (below) in Lovable's own project instructions as well, so Lovable's own edits follow them.
 
 ## Bolt and Replit
 
-- Neither documents a single default stack. Detect it from `package.json` and config files, then use the matching section.
-- Put the project rules in Bolt's project Knowledge, or in `replit.md` for Replit.
+- Neither documents a single default stack. Detect it from the project's dependencies and build setup, then use the matching section.
+- Put the project rules wherever the builder keeps its project instructions.
 
 ## Astro
 
 - Mostly static pages: page scans (pa11y-ci with the sitemap, or Playwright + axe) work well.
-- `eslint-plugin-astro` has `jsx-a11y-recommended` and `jsx-a11y-strict` configs for `.astro` files (needs `eslint-plugin-jsx-a11y` installed; the plugin's README calls itself experimental).
+- `eslint-plugin-astro` has `jsx-a11y-recommended` and `jsx-a11y-strict` configs for `.astro` files (needs `eslint-plugin-jsx-a11y` too; the plugin calls itself experimental).
 - Astro's dev toolbar has an Audit app for common accessibility issues; its docs say it's "not a replacement for dedicated tools like Pa11y or Lighthouse, or even better, humans!"
 - Interactive islands (React, Vue, Svelte components): check them with the rules for their framework, and scan after hydration.
 - `<html lang>` in the base layout; unique `<title>` per page.
@@ -77,7 +77,7 @@ Search the code for these first. They're behind most of what WebAIM's 2026 scan 
 
 ## Project rules to add
 
-Offer to add these to the project's rules file (`CLAUDE.md`, `AGENTS.md`, `replit.md`, Lovable instructions, Bolt Knowledge) so future changes follow them:
+Offer to add these to the file or setting where the project keeps its written rules for AI assistants, so future changes follow them:
 
 ```
 Accessibility rules (WCAG 2.2 AA):

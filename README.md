@@ -31,10 +31,16 @@ claude plugin install video-hooks@scrappy-skills
 - Research:
   - George Loewenstein, "The Psychology of Curiosity: A Review and Reinterpretation," *Psychological Bulletin*, https://doi.org/10.1037/0033-2909.116.1.75, 1994
   - ShortsIntel, "TikTok Hook Benchmarks 2026," https://www.shortsintel.com/statistics/tiktok-hook-benchmarks, 2026
+  - Jonah Berger and Katherine Milkman, "What Makes Online Content Viral?," *Journal of Marketing Research*, https://doi.org/10.1509/jmr.10.0353, 2012
+  - William Labov and Joshua Waletzky, "Narrative Analysis: Oral Versions of Personal Experience," 1967 (read through later summaries)
+  - Meta, "Fighting Engagement Bait on Facebook," https://about.fb.com/news/2017/12/news-feed-fyi-fighting-engagement-bait-on-facebook/, 2017
 - How solid it is:
   - Loewenstein: solid study (a peer-reviewed theory review; applying it to video hooks is our inference)
   - ShortsIntel: marketing claim (the publisher sells the tool behind the data; sample of videos already doing well)
-- Last checked: 2026-11-30
+  - Berger and Milkman: solid study of news articles; applying it to video is our inference
+  - Labov and Waletzky: a widely used model of how people tell personal stories; applying it to video openings is our inference
+  - Meta: platform statement about Facebook posts
+- Last checked: 2026-12-26
 - Full notes: [plugins/video-hooks/skills/video-script/references/research.md](plugins/video-hooks/skills/video-script/references/research.md)
 
 ### web-accessibility

@@ -14,7 +14,7 @@ Only what you point them at in your session: your project's files, a site you as
 
 ## What the plugins write
 
-Files in your own project, and only after you approve: page copy, code fixes, plans, reports, test files, a CI job, and for web-accessibility an `ACCESSIBILITY-EXCEPTIONS.md` file if you agree to an exception. You can edit or delete these like any other file.
+Files in your own project, and only after you approve: page copy, video scripts, code fixes, plans, reports, test files, a CI job, and for web-accessibility an `ACCESSIBILITY-EXCEPTIONS.md` file if you agree to an exception. You can edit or delete these like any other file.
 
 website-storytelling also works from the owner's own story. If the owner agrees, it saves a story brief (their story in their words, the facts and their sources, and which people may be named) as a file in their project, and the page copy it writes can name the owner and people who have agreed to be named. Nothing is saved anywhere else.
 

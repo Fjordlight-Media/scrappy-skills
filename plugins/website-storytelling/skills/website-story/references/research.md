@@ -91,7 +91,7 @@ Strength labels:
 
 ### R1. Absorption shifts beliefs and lowers fault-finding
 - **Claim:** Readers absorbed in a story ("transportation") took on story-consistent beliefs and found fewer "false notes". Labelling the story as fact or fiction made little difference.
-- **Source:** Green, M. C. & Brock, T. C. (2000). The role of transportation in the persuasiveness of public narratives. *Journal of Personality and Social Psychology* 79(5), 701–721. DOI 10.1037/0022-3514.79.5.701.
+- **Source:** Green, M. C. & Brock, T. C. (2000). The role of transportation in the persuasiveness of public narratives. *Journal of Personality and Social Psychology* 79(5), 701–721.
 - **Strength:** Solid study (four experiments, student samples).
 - **Last checked:** 2026-12-03.
 - **Limits:** One long literary story, short-term measures.
@@ -107,7 +107,7 @@ Strength labels:
 
 ### R3. Narratives persuade, modestly
 - **Claim:** Across 74 studies, narratives had small effects on beliefs, attitudes, intentions and behavior compared with no or unrelated messages.
-- **Source:** Braddock, K. & Dillard, J. P. (2016). *Communication Monographs* 83(4), 446–467. DOI 10.1080/03637751.2015.1128555. Effect sizes from a secondary summary by The Decision Lab.
+- **Source:** Braddock, K. & Dillard, J. P. (2016). *Communication Monographs* 83(4), 446–467. Effect sizes from a secondary summary by The Decision Lab.
 - **Strength:** Solid study. The specific numbers are **Unchecked** (publisher page refused access).
 - **Last checked:** 2026-12-03.
 - **Limits:** Compared mostly against no message, not against a good argument.
@@ -123,7 +123,7 @@ Strength labels:
 
 ### R5. Stories vs statistics: use both
 - **Claim:** One meta-analysis found statistics stronger for beliefs and attitudes, stories stronger for intention (Zebregs et al. 2015). A larger one (50 studies, 13,113 people) found no overall difference (Xu 2022).
-- **Sources:** Zebregs et al. (2015), *Health Communication* 30(3), 282–289; Xu, J. (2022), *Health Communication*, DOI 10.1080/10410236.2022.2137750
+- **Sources:** Zebregs et al. (2015), *Health Communication* 30(3), 282–289; Xu, J. (2022), *Health Communication*
 - **Strength:** Solid study (two meta-analyses that partly disagree).
 - **Last checked:** 2026-12-03 (abstracts).
 - **Limits:** Mostly health messages.
@@ -133,7 +133,7 @@ Strength labels:
 
 ### R6. The identifiable victim effect is contested
 - **Claim:** Small, Loewenstein & Slovic (2007) found more giving to one named child than to statistics, and less when statistics were added. A pre-registered replication found no support (Maier, Wong & Feldman 2023/2024). Kogut & Ritov's (2005) "single identified victim" effect failed a close replication with 2,003 people (2024), which did support helping one's own group more. Hart, Lane & Chinn (2018) found no difference between individual and group appeals. A meta-analysis found an overall r = .05 (Lee & Feeley 2016).
-- **Sources:** Small et al. (2007), *OBHDP* 102, 143–153; Maier et al., *Collabra: Psychology* 9(1), DOI 10.1525/collabra.90203; Kogut & Ritov (2005), *J. Behavioral Decision Making* 18, 157–167; replication in *Judgment and Decision Making* (2024), DOI 10.1017/jdm.2024.31; Hart et al. (2018), *PLoS ONE* 13(7) e0199535; Lee & Feeley (2016), *Social Influence* 11(3) (as cited in Hart et al.).
+- **Sources:** Small et al. (2007), *OBHDP* 102, 143–153; Maier et al. (2023), *Collabra: Psychology* 9(1); Kogut & Ritov (2005), *J. Behavioral Decision Making* 18, 157–167; replication in *Judgment and Decision Making* (2024); Hart et al. (2018), *PLoS ONE* 13(7) e0199535; Lee & Feeley (2016), *Social Influence* 11(3) (as cited in Hart et al.).
 - **Strength:** Solid study, **contested** (failed replications; Lee & Feeley moderators Unchecked).
 - **Last checked:** 2026-12-03.
 - **Limits:** The originals used real money and students; one replication used hypothetical money.
@@ -167,14 +167,14 @@ Strength labels:
 
 ### R10. Real underdog stories, with limits
 - **Claim:** Brand biographies with a real disadvantage plus determination raised purchase intent, choice and loyalty, through identification. The authors report limits: rejected for hospitals, where disadvantage threatens perceived quality, and weakened after acquisition by big firms.
-- **Sources:** Paharia, Keinan, Avery & Schor (2011). The Underdog Effect. *Journal of Consumer Research* 37(5), 775–790. DOI 10.1086/656219; interview on Harvard Business School's Working Knowledge
+- **Sources:** Paharia, Keinan, Avery & Schor (2011). The Underdog Effect. *Journal of Consumer Research* 37(5), 775–790; interview on Harvard Business School's Working Knowledge
 - **Strength:** Solid study. Press figures (e.g. "71%") are **Unchecked**.
 - **Last checked:** 2026-12-03.
 - **How the skill uses it:** A true struggle can be told if the owner wants it. Never invent one. Skip it for health, safety and money work.
 
 ### R11. Founder motives and authenticity
 - **Claim:** Intrinsic founder motives raised perceived authenticity and quality (Cinelli & LeBoeuf 2019). Founder stories stressing helping others raised perceived authenticity (Hamby, Brinberg & Daniloski 2019).
-- **Sources:** Cinelli & LeBoeuf (2019), *Journal of Consumer Psychology*, DOI 10.1002/jcpy.1123; news summary; Hamby et al. (2019), *Psychology & Marketing* 36(11), 1014–1026
+- **Sources:** Cinelli & LeBoeuf (2019), *Journal of Consumer Psychology*; news summary; Hamby et al. (2019), *Psychology & Marketing* 36(11), 1014–1026
 - **Strength:** Solid study (abstract and press level). Neither measured purchase.
 - **Last checked:** 2026-12-03.
 - **How the skill uses it:** Ask for the real reason. If it's partly about money, that's fine to say plainly. Never claim "founder stories raise sales".
@@ -183,7 +183,7 @@ Strength labels:
 
 ### R12. People recognize persuasion and resist it
 - **Claim:** People learn persuasion tactics and use that knowledge to cope (Friestad & Wright 1994). Across 61 papers, making persuasive intent recognizable raised resistance and lowered credibility (Eisend et al. 2020).
-- **Sources:** Friestad & Wright (1994), *Journal of Consumer Research* 21(1), 1–31, DOI 10.1086/209380; Eisend et al. (2020), *Journal of Advertising* 49(3), 344–366
+- **Sources:** Friestad & Wright (1994), *Journal of Consumer Research* 21(1), 1–31; Eisend et al. (2020), *Journal of Advertising* 49(3), 344–366
 - **Strength:** Standard (the field's main framework) + Solid study.
 - **Last checked:** 2026-12-03.
 - **Limits:** The meta-analysis is about sponsored content. The lesson is not "hide intent"; it is "don't make the page feel like a tactic".
@@ -405,7 +405,7 @@ Strength labels:
 
 ### R41. Dark patterns
 - **Claim:** A crawl of about 11,000 shopping sites found dark patterns on about 11%, including 157 deceptive countdown timers and testimonials of uncertain origin (Mathur et al. 2019). In experiments with US adults, mild dark patterns more than doubled sign-ups for a dubious service without backlash (Luguri & Strahilevitz 2021).
-- **Sources:** Mathur et al. (2019), "Dark Patterns at Scale", arXiv 1907.07032; Luguri & Strahilevitz (2021), "Shining a Light on Dark Patterns", *Journal of Legal Analysis* 13(1), 43.
+- **Sources:** Mathur et al. (2019), "Dark Patterns at Scale"; Luguri & Strahilevitz (2021), "Shining a Light on Dark Patterns", *Journal of Legal Analysis* 13(1), 43.
 - **Strength:** Solid study.
 - **Last checked:** 2026-12-03.
 - **How the skill uses it:** Mild manipulation works and goes unnoticed, so restraint is a rule, not a tactic: no fake urgency or scarcity, no invented proof, no confirmshaming, no pre-checked boxes, no hidden costs.
@@ -421,7 +421,7 @@ Strength labels:
 
 ### R43. Accessibility basics the story touches
 - **Claim:** Meaningful images need text alternatives (WCAG 1.1.1, A). Prerecorded video with speech needs captions (1.2.2, A). Text contrast 4.5:1, large text 3:1 (1.4.3, AA). Moving content lasting more than 5 seconds needs pause, stop or hide (2.2.2, A). `prefers-reduced-motion` can turn off non-essential motion (2.3.3, AAA; technique C39).
-- **Sources:** W3C: WCAG 2.2; Understanding "Pause, Stop, Hide"; Understanding "Animation from Interactions"; technique C39.
+- **Sources:** W3C: the current WCAG standard; Understanding "Pause, Stop, Hide"; Understanding "Animation from Interactions"; technique C39.
 - **Strength:** Standard.
 - **Last checked:** 2026-12-03 (some pages from known text, not reopened).
 - **How the skill uses it:** Alt text that tells the story, captions, readable text over photos, pausable motion. The full check belongs to the web-accessibility plugin's accessibility-check skill.

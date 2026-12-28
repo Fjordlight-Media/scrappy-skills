@@ -2,7 +2,7 @@
 
 Claude Code plugin with one skill, `website-story`: a story editor for websites. It learns what kind of site it is, what the owner wants visitors to do and feel, and the owner's own story, then plans pages, writes copy in the owner's words and suggests design changes. It changes nothing until the owner approves its plan and drafts.
 
-Published by Fjordlight Media LLC (Gjallar Studio). License: MIT. The privacy policy is linked from the plugin's listing.
+Published by Fjordlight Media LLC (Gjallar Studio). License: MIT. The privacy policy is in Fjordlight Media's scrappy-skills project on GitHub.
 
 ## Promotion and third-party names in its output
 

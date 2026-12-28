@@ -275,7 +275,7 @@ Strength labels:
 
 ### R24. The home page says what this is
 - **Claim:** A home page should work as an elevator pitch: what you do, in users' words, no generic welcome.
-- **Source:** NN/g, "Homepage Design: 5 Fundamental Principles" (2024).
+- **Source:** NN/g, article on five principles of home page design (2024).
 - **Strength:** Expert practice.
 - **Last checked:** 2026-12-03.
 - **How the skill uses it:** Facts before story: the first line is a plain statement of what the site is.
@@ -334,7 +334,7 @@ Strength labels:
 ### R32. Nonprofit sites
 - **Claim:** Donation forms mostly worked; the main problem was "poor content usability": finding what the group does and judging trust. Volunteer info worked when it gave duties and hours.
 - **Source:** NN/g, "Non-Profit Websites: Donations" (2011).
-- **Strength:** Expert practice (old). The "43% put mission on homepage" figure is **Unchecked**.
+- **Strength:** Expert practice (old). The "43% put mission on the home page" figure is **Unchecked**.
 - **Last checked:** 2026-12-03.
 - **How the skill uses it:** Lead with what the group does and what a gift does. Story supports trust.
 

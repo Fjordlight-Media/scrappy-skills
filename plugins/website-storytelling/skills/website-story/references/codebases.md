@@ -11,13 +11,14 @@ How to deliver and apply the work on each path. The notes on where text lives de
 
 ## Path 1: existing site with code
 
-What to deliver:
+What to deliver, in your reply, before any file changes:
 1. **Section inventory** from the code: section · its job now · keep / rewrite / cut / move. Plus the **photo inventory**: which images are real, which are stock or AI-made.
 2. **Page plan as a structure diff:** current order vs proposed order (mobile order), one reason per move ("Menu moved above the story: diners look for the menu first, R30").
-3. **Copy edits** in place, in the files where the text lives. Copy changes and structure changes are separate proposals.
+3. **Copy changes** as before and after text, with the file each one belongs in. Copy changes and structure changes are separate proposals.
 4. **Design changes inside the existing system** (tokens, theme, components). New fonts, libraries or images only after asking.
 
-How to edit:
+How to edit, once the owner has said yes (see "Before you change any file" in the main instructions):
+- Edit in place, in the files where the text lives.
 - Smallest change that does the job. Keep components, class names and layout unless the approved plan says otherwise.
 - If the project keeps text in language or message files, edit those, not the components. Change every language the owner wants changed; flag the others.
 - Don't edit generated files or files a component library owns. If text is hard-coded inside a shared component, ask before changing the component.
@@ -56,7 +57,7 @@ Don't log in, publish or change anything on their account.
 
 ## Path 3: no site yet
 
-Deliver:
+Deliver in your reply, as words. Don't build a page or save files unless the owner asks:
 1. The story brief.
 2. A **site map**: 3–5 pages for most small sites, matched to the site file.
 3. A **wireframe in words** per page, in mobile order:

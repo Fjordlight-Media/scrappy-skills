@@ -30,13 +30,13 @@ How to edit, once the owner has said yes (see "Before you change any file" in th
 
 | Stack | Look here first |
 |---|---|
-| React (Vite) | `src/pages`, `src/routes`, `src/components`; i18n files such as `src/locales/*.json` |
-| Next.js | `app/**/page.tsx` or `pages/`; MDX content; message files for `next-intl` or similar |
-| Astro | `src/pages/*.astro`; content collections in `src/content/`; MDX |
-| Lovable, Bolt, v0 | React projects (often Vite or Next.js, with shadcn/ui); text in `src/pages`, `src/routes`, `src/components` or `app/`. If the owner keeps working in the builder, ask how their project syncs with manual edits before changing files |
-| Shopify theme | `sections/*.liquid`, `templates/*.json` (text set in the theme editor), `locales/*.json`, `config/settings_data.json`. Product and page content lives in Shopify admin (Path 2) |
+| React (Vite) | The pages, routes and components folders; language files if there are any |
+| Next.js | The page files in the app or pages folder; MDX content; language or message files |
+| Astro | The pages folder; content collections; MDX |
+| Lovable, Bolt, v0 | React projects (often Vite or Next.js, with shadcn/ui); text in the pages, routes, components or app folder. If the owner keeps working in the builder, ask how their project syncs with manual edits before changing files |
+| Shopify theme | The sections and templates folders (template text is set in the theme editor), the language files and the saved theme settings. Product and page content lives in Shopify admin (Path 2) |
 | WordPress | Content lives in the database: use Path 2 (paste into the editor). Theme templates only for fixed text in the theme |
-| Hugo, Jekyll, Eleventy | Markdown in `content/` or similar, plus data files and layouts |
+| Hugo, Jekyll, Eleventy | Markdown in the content folder or similar, plus data files and layouts |
 | Headless CMS (Sanity, Contentful and others) | The CMS, not the repo: Path 2 |
 
 ## Path 2: live site without code access
@@ -44,11 +44,11 @@ How to edit, once the owner has said yes (see "Before you change any file" in th
 Deliver:
 1. A read of the live pages and the same section and photo inventory.
 2. A **paste-ready copy deck** keyed to each page and block:
-   ```
-   Home → Banner block → Heading: …
-   Home → Banner block → Button: Book a table → links to: [booking page]
-   Home → Text block 2 → …
-   ```
+
+   - Home → Banner block → Heading: …
+   - Home → Banner block → Button: Book a table → links to: [booking page]
+   - Home → Text block 2 → …
+
 3. A **builder-settings design brief** (design-translation.md): only what their builder can change.
 4. A short **shot list** for missing photos.
 5. A plain-language **check to run after editing**: the five-second check and the pressure-pattern list from page-check.md, written for someone who doesn't read code.
@@ -61,18 +61,17 @@ Deliver in your reply, as words. Don't build a page or save files unless the own
 1. The story brief.
 2. A **site map**: 3–5 pages for most small sites, matched to the site file.
 3. A **wireframe in words** per page, in mobile order:
-   ```
-   Home (mobile order)
-   1. Header: name · Menu · [Book a table]
-   2. Hero: H1 "Wood-fired pizza in [town]" · line with one true detail · [Book a table]
-      Photo: the oven at service (real, not stock)
-   3. Facts: today's hours · address (map link) · phone (tap to call)
-   4. Menu teaser: 3 dishes described by taste and method → [Full menu]
-   5. Story paragraph: photo of the owners + about 80 words → "Our story"
-   6. Reviews: link to Google reviews (count and rating, as of [date])
-   7. Footer: hours, address, phone, socials
-   Main action: Book · Second: See the menu
-   ```
+
+   - Home (mobile order)
+   - 1: Header: name · Menu · [Book a table]
+   - 2: Hero: H1 "Wood-fired pizza in [town]" · line with one true detail · [Book a table] Photo: the oven at service (real, not stock)
+   - 3: Facts: today's hours · address (map link) · phone (tap to call)
+   - 4: Menu teaser: 3 dishes described by taste and method → [Full menu]
+   - 5: Story paragraph: photo of the owners + about 80 words → "Our story"
+   - 6: Reviews: link to Google reviews (count and rating, as of [date])
+   - 7: Footer: hours, address, phone, socials
+   - Main action: Book · Second: See the menu
+
 4. The copy deck and the design brief.
 5. Only if the owner wants it: a **builder prompt** they paste themselves into Lovable, v0, Bolt or similar. It must include the site map, the copy, the photos to use, and this line: "Use only the facts, text and photos given here. Don't add testimonials, reviews, numbers, awards, stock photos of people, countdown timers, pop-ups or placeholder claims. Mark anything missing as [ASK]." Builders fill gaps with stock content unless told not to.
 

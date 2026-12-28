@@ -65,10 +65,8 @@ Why: invented details are lies told in the owner's name. Users have grown more s
 
 Keep it for the owner, off the page. One row per fact on any page:
 
-```
-Fact on page | Where it's from | Checked on | Strength | Owner OK?
-"41 nests in spring 2026" | Owner's volunteer log | 2026-12-03 | Owner's own count | yes
-"State survey found…" | [agency name, link] | 2026-12-03 | Standard | yes
-```
+- Fact on page | Where it's from | Checked on | Strength | Owner OK?
+- "41 nests in spring 2026" | Owner's volunteer log | 2026-12-03 | Owner's own count | yes
+- "State survey found…" | [agency name, link] | 2026-12-03 | Standard | yes
 
 Strength uses the same labels as research.md, plus "Owner's own count" for the owner's figures. Anything without a row doesn't go on the page.

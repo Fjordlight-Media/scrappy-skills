@@ -99,15 +99,13 @@ The word counts and the table are judgment built on R21, R22 and R25.
 
 ## Design brief format
 
-```
-Design brief: [site]
-Path: code with design system / builder settings only / no site yet
-Three words: warm · unhurried · handmade (from: "owner's words")
-Keep: [existing tokens, fonts, colors that already fit]
-Change: [at most 5 suggestions, each with a one-line reason]
-Type: [heading and body suggestion, or "keep current"]
-Color: [base, text, accent for the main action only] (contrast checked: yes/no)
-Photos: keep [ ] · drop [ ] · shoot [people / place / process / result]
-Motion: none needed / [specific, with reduced-motion fallback]
-Evidence: real photos = expert practice; the rest is design judgment
-```
+- Design brief: [site]
+- Path: code with design system / builder settings only / no site yet
+- Three words: warm · unhurried · handmade (from: "owner's words")
+- Keep: [existing tokens, fonts, colors that already fit]
+- Change: [at most 5 suggestions, each with a one-line reason]
+- Type: [heading and body suggestion, or "keep current"]
+- Color: [base, text, accent for the main action only] (contrast checked: yes/no)
+- Photos: keep [ ] · drop [ ] · shoot [people / place / process / result]
+- Motion: none needed / [specific, with reduced-motion fallback]
+- Evidence: real photos = expert practice; the rest is design judgment

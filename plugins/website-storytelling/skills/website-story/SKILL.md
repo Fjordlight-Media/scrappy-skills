@@ -99,7 +99,7 @@ Sensible defaults. Adapt them to the site.
 **Page plan** (one per page, mobile order)
 
 - [Page] · shape: [ ] · lead character: [ ] · main action: [ ] · second: [ ]
-- 1: [section]: job · content · proof · photo
+- 1: [section] · job · content · proof · photo
 - 2: …
 - Moved: [section] above [section], because [reason, R-number if any]
 

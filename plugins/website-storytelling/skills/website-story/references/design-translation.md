@@ -105,7 +105,7 @@ The word counts and the table are judgment built on R21, R22 and R25.
 - Keep: [existing tokens, fonts, colors that already fit]
 - Change: [at most 5 suggestions, each with a one-line reason]
 - Type: [heading and body suggestion, or "keep current"]
-- Color: [base, text, accent for the main action only] (contrast checked: yes/no)
+- Color: [base, text, accent for the main action only] · contrast checked: yes/no
 - Photos: keep [ ] · drop [ ] · shoot [people / place / process / result]
 - Motion: none needed / [specific, with reduced-motion fallback]
 - Evidence: real photos = expert practice; the rest is design judgment
